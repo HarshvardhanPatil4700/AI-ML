@@ -1,0 +1,108 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ==============================
+# Virtual Environments
+# ==============================
+venv/
+.venv/
+env/
+ENV/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ==============================
+# IDE and Editor Files
+# ==============================
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# ==============================
+# Environment Variables & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================
+# Machine Learning Models
+# ==============================
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.model
+
+# ==============================
+# Datasets & Large Files
+# ==============================
+*.csv
+*.parquet
+*.feather
+*.zip
+*.tar
+*.gz
+*.7z
+
+# ==============================
+# TensorFlow & PyTorch
+# ==============================
+logs/
+runs/
+lightning_logs/
+wandb/
+mlruns/
+tensorboard/
+
+# ==============================
+# Cache Files
+# ==============================
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# Build & Distribution
+# ==============================
+build/
+dist/
+*.egg-info/
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# Operating System Files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Temporary Files
+# ==============================
+*.tmp
+*.bak
+*.swp
+*.swo
